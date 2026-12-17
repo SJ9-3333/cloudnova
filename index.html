@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CloudNova - Cloud Hosting Platform</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#f8faff;color:#14213d}
+header{height:75px;display:flex;align-items:center;
+justify-content:space-between;padding:0 8%;background:white;
+box-shadow:0 2px 15px #dce5f5}
+.logo{font-size:27px;font-weight:bold;color:#2463eb}
+nav a{text-decoration:none;color:#26344d;margin:0 14px;font-size:14px}
+.btn{background:#2563eb;color:white;padding:13px 22px;
+border-radius:8px;text-decoration:none;display:inline-block}
+.hero{text-align:center;padding:100px 20px 80px;
+background:linear-gradient(135deg,#edf4ff,#ffffff)}
+.badge{display:inline-block;background:#e1ebff;color:#2563eb;
+padding:9px 16px;border-radius:30px;font-size:13px}
+h1{font-size:55px;line-height:1.15;margin:25px auto;
+max-width:850px}
+h1 span{color:#2563eb}
+.hero p{color:#64748b;font-size:18px;line-height:1.7;
+max-width:650px;margin:0 auto 30px}
+.buttons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.secondary{background:white;color:#2563eb;border:1px solid #d5e1f5}
+.stats{display:flex;justify-content:center;gap:65px;
+padding:35px 15px;background:white;flex-wrap:wrap}
+.stat{text-align:center}
+.stat strong{font-size:25px;color:#2563eb}
+.stat p{color:#64748b;margin-top:7px;font-size:13px}
+section{padding:75px 8%;text-align:center}
+.section-title{font-size:35px;margin-bottom:15px}
+.sub{color:#718096;margin-bottom:40px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:white;padding:30px;border:1px solid #e5eaf3;
+border-radius:15px;text-align:left;box-shadow:0 8px 25px #e8eef8}
+.icon{font-size:30px;margin-bottom:20px}
+.card h3{margin-bottom:12px;font-size:21px}
+.card p{color:#718096;line-height:1.6;font-size:14px}
+.price{font-size:32px;font-weight:bold;margin:18px 0;color:#2563eb}
+.card ul{list-style:none;color:#64748b;line-height:2.2;
+font-size:14px;margin-bottom:20px}
+.card a{display:block;text-align:center}
+.cta{background:#102b59;color:white;border-radius:20px;
+padding:60px 20px}
+.cta p{color:#cbd5e1;margin:15px 0 25px}
+footer{background:white;padding:30px 8%;text-align:center;
+color:#718096;font-size:13px}
+@media(max-width:750px){
+header{padding:0 5%}
+nav{display:none}
+h1{font-size:38px}
+.cards{grid-template-columns:1fr}
+.stats{gap:30px}
+section{padding:55px 6%}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">☁ CloudNova</div>
+<nav>
+<a href="#">Home</a>
+<a href="#features">Features</a>
+<a href="#hosting">Hosting</a>
+<a href="#pricing">Pricing</a>
+<a href="#">Login</a>
+</nav>
+<a class="btn" href="#">Get Started</a>
+</header>
+
+<div class="hero">
+<div class="badge">☁ Your Next-Generation Cloud Platform</div>
+<h1>Deploy Anything.<br><span>Scale Everything.</span></h1>
+<p>Build, deploy and manage your websites, applications and
+databases from one powerful cloud platform.</p>
+<div class="buttons">
+<a class="btn" href="#">Start Building →</a>
+<a class="btn secondary" href="#features">Explore Features</a>
+</div>
+</div>
+
+<div class="stats">
+<div class="stat"><strong>Fast</strong><p>Simple Deployment</p></div>
+<div class="stat"><strong>Secure</strong><p>Protected Infrastructure</p></div>
+<div class="stat"><strong>Scalable</strong><p>Grow Your Projects</p></div>
+</div>
+
+<section id="features">
+<h2 class="section-title">Everything You Need to Build</h2>
+<p class="sub">One platform for your entire development workflow.</p>
+<div class="cards">
+<div class="card">
+<div class="icon">🌐</div>
+<h3>Website Hosting</h3>
+<p>Host static websites with simple project management.</p>
+</div>
+<div class="card">
+<div class="icon">⚡</div>
+<h3>Application Hosting</h3>
+<p>Deploy and manage Node.js applications in the cloud.</p>
+</div>
+<div class="card">
+<div class="icon">🗄️</div>
+<h3>Cloud Databases</h3>
+<p>Manage PostgreSQL databases for your applications.</p>
+</div>
+<div class="card">
+<div class="icon">🐙</div>
+<h3>GitHub Deployment</h3>
+<p>Connect your GitHub repository and prepare deployments.</p>
+</div>
+<div class="card">
+<div class="icon">🔗</div>
+<h3>Custom Domains</h3>
+<p>Connect your own domain to hosted projects.</p>
+</div>
+<div class="card">
+<div class="icon">📊</div>
+<h3>Project Dashboard</h3>
+<p>Manage projects and monitor resource usage.</p>
+</div>
+</div>
+</section>
+
+<section id="hosting">
+<div class="cta">
+<h2 class="section-title">Your Projects Deserve Better Cloud</h2>
+<p>Build your next big idea with CloudNova.</p>
+<a href="#" class="btn">Get Started Today →</a>
+</div>
+</section>
+
+<section id="pricing">
+<h2 class="section-title">Simple & Flexible Plans</h2>
+<p class="sub">Choose a plan as your projects grow.</p>
+<div class="cards">
+<div class="card">
+<h3>Free</h3>
+<div class="price">₹0</div>
+<ul>
+<li>✓ Starter project dashboard</li>
+<li>✓ Basic project management</li>
+<li>✓ Demo experience</li>
+</ul>
+<a href="#" class="btn">Get Started</a>
+</div>
+<div class="card">
+<h3>Pro</h3>
+<div class="price">Coming Soon</div>
+<ul>
+<li>✓ Application hosting</li>
+<li>✓ Custom domains</li>
+<li>✓ Usage monitoring</li>
+</ul>
+<a href="#" class="btn">Coming Soon</a>
+</div>
+<div class="card">
+<h3>Business</h3>
+<div class="price">Coming Soon</div>
+<ul>
+<li>✓ Advanced hosting</li>
+<li>✓ Database services</li>
+<li>✓ Priority support</li>
+</ul>
+<a href="#" class="btn">Coming Soon</a>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 CloudNova. All rights reserved.</p>
+<p>Cloud Hosting • App Deployment • Database Management</p>
+</footer>
+
+</body>
+  </html>
